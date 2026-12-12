@@ -15,4 +15,3 @@ rabbitmq:management
 #支持指定架构
 #--platform=linux/arm64 xiaoyaliu/alist
 crocodilestick/Calibre-Web-Automated:latest
-
