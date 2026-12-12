@@ -23,9 +23,7 @@ jobs:
         echo "Before freeing up disk space"
         echo "=============================================================================="
         df -hT
-        sudo systemctl stop actions.runner
         rm -rf _work/*
-        sudo systemctl start actions.runner
         echo "=============================================================================="
 
     # 增加可用磁盘空间
