@@ -21,7 +21,7 @@ jobs:
     - name: Before freeing up disk space
       run: |
         echo "Before freeing up disk space"
-        du -sh /dev/root | sort -hr 
+        rm -rf /var/lib/docker/
         echo "=============================================================================="
         df -hT
         echo "=============================================================================="
