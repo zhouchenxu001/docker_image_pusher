@@ -21,7 +21,6 @@ jobs:
     - name: Before freeing up disk space
       run: |
         echo "Before freeing up disk space"
-        sudo rm -rf /var/lib/docker/
         echo "=============================================================================="
         df -hT
         echo "=============================================================================="
@@ -34,7 +33,6 @@ jobs:
         swap-size-mb: 128
         remove-dotnet: 'true'
         remove-haskell: 'true'
-        ‌remove-docker-images‌: 'true'
         # 如果空间还是不够用，可以把以下开启，清理出更多空间
         # remove-android: 'true'
         # remove-codeql: 'true'
