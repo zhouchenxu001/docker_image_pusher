@@ -22,6 +22,7 @@ jobs:
       run: |
         echo "Before freeing up disk space"
         echo "=============================================================================="
+        docker system prune -f || true
         df -hT
         echo "=============================================================================="
 
@@ -29,6 +30,8 @@ jobs:
     - name: Maximize build space
       uses: easimon/maximize-build-space@master
       with:
+        tool-cache: true
+        swap-storage: true
         root-reserve-mb: 5120
         swap-size-mb: 1024
         remove-dotnet: 'true'
